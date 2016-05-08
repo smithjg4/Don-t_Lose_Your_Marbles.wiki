@@ -20,3 +20,5 @@ DLYM uses an Arduino Uno micro-controller to read the inputs and control outputs
 ## What is in the DLYM?
 
 ## References
+
+1.	"L3G4200D Tripple Axis Gyroscope + Arduino." Bildr.org. Bildr, 15 June 2011. Web. 02 May 2016. <http://bildr.org/2011/06/l3g4200d-arduino/>.
