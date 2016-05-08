@@ -19,4 +19,9 @@ The actual maze was machined out of a piece of High Density Polyethylene (HDPE) 
 
 Using the box I designed to create dimensioned drawings, I was able to cut all of the pieces out of wood.
 
+![](https://github.com/smithjg4/Don-t_Lose_Your_Marbles/blob/master/Side%20Drawing.PNG)
+
+---
+##Construction
+
 
