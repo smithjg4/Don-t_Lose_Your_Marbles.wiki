@@ -1,4 +1,4 @@
-# Don't Lose Your Marbles (DLYM)!!
+# Don't Lose Your Marbles!! (DLYM)
 Ryan Covington and Joshua Smith
 
 5/8/2016
