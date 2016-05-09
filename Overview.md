@@ -17,6 +17,14 @@ The maze is tilted by a standard servo. The gyroscope on a GY-80 module reads in
 
 DLYM uses an Arduino Uno micro-controller to read the inputs and control outputs. The main input comes from a GY-80 module which includes a 3-axis accelerometer, 3-axis gyroscope, 3-axis magnetometer, thermometer, and barometer. Only the x-axis of the gyroscope was used in this project. Calibration occurs when the device first turns on and an initial x-axis value is read and stored. The values read in from the x-axis are then continuously compared to this initial value to calculate the appropriate tilt value. This tilt value is fed into the standard servo motor which has a 180 degree range of motion.
 
+The push button is wired between ground and digital input pin 4. The pull-up resistor is engaged for this pin so that when the button is open, the pin will always read a HIGH signal. When the button is pressed, the pin instead reads a digital LOW and begins the game.
+
+The potentiometer is wired in series with a 1k Ohm resistor between ground and 3.3 V. Analog input pin A0 is attached to the connection between the resistor and potentiometer , allowing it to read the voltage drop across the potentiometer. This voltage is read as an integer between 0 and 1024 which is scaled to control the amount of time used by the game.
+
+The buzzer is wired in series with another potentiometer between ground and digital output pin 6. The potentiometer allows for volume control by varying its resistance and therefore the current that is allowed to flow through the buzzer. The buzzer is driven by a square wave from the Arduino that plays the song Crazy Train by cycling through frequencies in an integer array.
+
+Four LEDs are included for visual effects. Each LED is wired in series with a 1k Ohm resistor between ground and a digital output pin from 7 to 10. The LEDs are played in a pattern found an integer array in time with the music.
+
 A clock is implemented in the code to keep the songs and LED blinks in time. The clock pulses every ten milliseconds using the Arduino Uno's internal oscillator. The tone of the buzzer can then be changed by counting clock HIGH pulses and outputting new values at the appropriate time.
 
 ## What is in DLYM?
@@ -32,8 +40,8 @@ The components of DLYM are listed below:
 * 4 LEDs - $0.84 [10]
 * 1 Buzzer - $0.99 [11]
 * 1 GY-80 3-Axis Gyroscope - $19.34 [12]
-* 1 HDPE Plastic - $xx.xx [13]
-* 1 Wood Frame - $xx.xx [14]
+* 1 HDPE Plastic - $34.31 [13]
+* 1 Wood Frame - $23.00
 
 * Total Price - $xx.xx
 
