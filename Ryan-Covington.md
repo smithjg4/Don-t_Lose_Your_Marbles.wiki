@@ -24,4 +24,8 @@ Using the box I designed to create dimensioned drawings, I was able to cut all o
 ---
 ##Construction
 
+After all of the drawings were made, the pieces were cut of of 3/8" thick plywood.
+
+![](https://github.com/smithjg4/Don-t_Lose_Your_Marbles/blob/master/Wood%20Box.JPG)
+
 
