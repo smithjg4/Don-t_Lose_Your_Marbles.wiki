@@ -3,7 +3,7 @@ The majority of my contributions were all of the tangible aspects.
 ---
 ##Design
 
-![](https://github.com/smithjg4/Don-t_Lose_Your_Marbles/blob/master/Final%20Maze.PNG)
+![](https://github.com/smithjg4/Don-t_Lose_Your_Marbles/blob/master/Ryan_Covington/Final%20Maze.PNG)
 
 So the first thing that was done was to design the maze path into a piece of stock that was 1 foot by 2 feet. After that was designed, the enclosure was designed around it. 
 
