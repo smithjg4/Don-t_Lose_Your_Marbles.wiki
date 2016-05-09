@@ -10,7 +10,7 @@ So the first thing that was done was to design the maze path into a piece of sto
 ---
 ##Maze 
 
-![](https://github.com/smithjg4/Don-t_Lose_Your_Marbles/blob/master/Maze.JPG)
+![](https://github.com/smithjg4/Don-t_Lose_Your_Marbles/blob/master/Ryan_Covington/Maze.JPG)
 
 The actual maze was machined out of a piece of High Density Polyethylene (HDPE) using the CNC mill in the shop. This was created using a 5/8" ball end mill; which allowed for 1/2" gumballs/marbles to fit nicely. The machining operation took about 
 
