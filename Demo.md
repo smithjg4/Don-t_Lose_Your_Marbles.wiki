@@ -6,4 +6,4 @@ Here is a link to a video demonstration of the Don't Lose Your Marbles embedded 
 
 [DEMO](https://www.youtube.com/watch?v=1fx9dltlVLM&feature=youtu.be)
 
-*The continuous motor worked as intended but we could not find a proper way to mount it for it's intended purpose without interfering with the maze.
+*The continuous motor worked as expected (rotated to release marble) but we could not find a proper way to mount it for it's intended purpose without interfering with the maze.
