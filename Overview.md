@@ -42,7 +42,6 @@ The components of DLYM are listed below:
 * 1 GY-80 3-Axis Gyroscope - $19.34 [12]
 * 1 HDPE Plastic - $34.31 [13]
 * 1 Wood Frame - $23.00
-
 * Total Price - $108.47
 
 ## References
