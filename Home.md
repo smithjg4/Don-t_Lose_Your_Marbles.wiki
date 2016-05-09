@@ -19,6 +19,48 @@ DLYM uses an Arduino Uno micro-controller to read the inputs and control outputs
 
 ## What is in the DLYM?
 
-## References
+A clock is implemented in the code to keep the songs in time. The clock pulses every ten seconds using the Arduino Uno's internal oscillator. The tone of the buzzer can then be changed by counting clock HIGH pulses and outputting new values at the appropriate time.
 
+## What is in the Music Maker?
+The components of the Music Maker are listed below:
+* 1 Continuous Servo Motor - $7.50 [2]
+* 1 Standard Servo Motor - $8.25 [3]
+* 4 1000 Ohm Resistors - $0.40 [4]
+* 2 Tactile Push Buttons - $1.63 [5]
+* 2 Potentiometers -$1.78 [6]
+* 1 Arduino Uno - $5.97 [7]
+* Wires - $0.46 [8]
+* 1 Breadboard - $4.00 [9]
+* 4 LEDs - $0.84 [10]
+* 1 Buzzer - $0.99 [11]
+* 1 GY-80 3-Axis Gyroscope - $19.34 [12]
+* 1 HDPE Plastic - $xx.xx [13]
+* 1 Wood Frame - $xx.xx [14]
+
+* Total Price - $xx.xx
+
+## References
 1.	"L3G4200D Tripple Axis Gyroscope + Arduino." Bildr.org. Bildr, 15 June 2011. Web. 02 May 2016. <http://bildr.org/2011/06/l3g4200d-arduino/>.
+
+2.	"Continuous Rotation Micro Servo." Adafruit.com. Adafruit, 2016. Web. 08 May 2016. <https://www.adafruit.com/products/2442>.
+
+3.	"Parallax Standard Servo 180 Degree Rotation." Amazon.com. Amazon, 2016. Web. 08 May 2016. <http://www.amazon.com/Parallax-Standard-Servo-Degree-Rotation/dp/B005T7BMZG?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00>.
+
+4.	"1/4W 1K OHM Resistor." Opentip.com. Opentip, 2016. Web. 01 May. 2016. <http://www.opentip.com/product_info.php?products_id=1886114>.
+
+5.	"100pcs Tactile Push Button Switch Momentary Tact 6x6x5mm DIP Through Hole 4pin | EBay." EBay. EBay, 2016. Web. 03 Mar. 2016. <http://www.ebay.com/itm/like/261851293559?ul_noapp=true&chn=ps&lpid=82>.
+
+6.	"Arduino UNO R3 Development Board Microcontroller." Newegg.com. New Egg, 2016. Web. 03 Mar. 2016. <http://www.newegg.com/Product/Product.aspx?Item=9SIA7BF2K19064&nm_mc=KNC-GoogleMKP-PC&cm_mmc=KNC-GoogleMKP-PC-_-pla-_-Gadgets-_-9SIA7BF2K19064&gclid=CLyhidmIpcsCFZNZhgoddX8OIg&gclsrc=aw.ds>.
+
+7.	"920-0008-01 (per Piece) SchmartBoard | Mouser." Mouser.com. Mouser Electronics, 2016. Web. 03 Mar. 2016. <http://www.mouser.com/ProductDetail/SchmartBoard/920-0008-01-per-piece/?qs=A6MsUmktA0ybBJjOmChibA%3D%3D&gclid=CN-4qr6JpcsCFcNehgodr_YLqQ>.
+
+8.	"Tiny Breadboard." Adafruit.com. Adafruit, n.d. Web. 03 Mar. 2016. <https://www.adafruit.com/products/65?gclid=CIiWnYeKpcsCFQ9Zhgod5dMJKw>.
+
+9.	"B10K Linear Potentiometer (Breadboard Friendly)." OddWires.com. OddWires, 2016. Web. 01 May 2016. <http://www.oddwires.com/b10k-linear-potentiometer-breadboard-friendly/?gclid=CLLB7NzPucwCFQUFaQodoscNbg>.
+
+10.	"Standard LEDs - Through Hole Blue Round LED." Mouser.com. Mouser Electronics, 2016. Web. 01 May 2016. <http://www.mouser.com/ProductDetail/Cree-Inc/C503B-BCS-CV0Z0461/?qs=UHyCXFkX5Ex3pZZMTHReQQ%3D%3D&gclid=CLLK673QucwCFQgxaQod6hoOGg>.
+
+11.	"Piezo Transducer 85dB 5Vp-p." Jameco.com. Jameco Electronics, 2016. Web. 01 May 2016. <http://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&productId=2210968&catalogId=10001&langId=-1&CID=GOOG&gclid=CPidwabbucwCFYM2aQodck8NRA>.
+
+
+12.	"GY-80 - Multi Sensor Board." Selfbuilt.net. Selfbuilt, n.d. Web. 01 May 2016. <http://selfbuilt.net/shop/gy-80-inertial-management-unit>.
