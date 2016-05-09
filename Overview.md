@@ -7,6 +7,8 @@ Ryan Covington and Joshua Smith
 
 DLYM is an interactive game which tests the users balancing act. The game drops a marble in a maze and challenges the user to tilt a gyroscope and therefore the maze to guide the marble to the end before the time runs out. A friendly buzzer audibly reminds you that the clock is running and will not stop for anyone.
 
+![](https://github.com/smithjg4/Don-t_Lose_Your_Marbles/blob/master/Joshua_Smith/Dont_Lose_Your_Marbles.jpg)
+
 ## What does DLYM do?
 
 The DLYM consists of a plastic maze suspended in a wooden box with a controller attached. When the right push button is pressed, a continuous servo motor spins to drop a marble into the maze and the timer begins. A buzzer plays music that intensifies when time is running low to urge the user to speed run the maze. LEDs blink in rhythm to add visual effects.
