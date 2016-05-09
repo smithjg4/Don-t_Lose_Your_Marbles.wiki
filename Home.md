@@ -17,9 +17,7 @@ The maze is tilted by a standard servo. The gyroscope on a GY-80 module reads in
 
 DLYM uses an Arduino Uno micro-controller to read the inputs and control outputs. The main input comes from a GY-80 module which includes a 3-axis accelerometer, 3-axis gyroscope, 3-axis magnetometer, thermometer, and barometer. Only the x-axis of the gyroscope was used in this project. Calibration occurs when the device first turns on and an initial x-axis value is read and stored. The values read in from the x-axis are then continuously compared to this initial value to calculate the appropriate tilt value. This tilt value is fed into the standard servo motor which has a 180 degree range of motion.
 
-## What is in DLYM?
-
-A clock is implemented in the code to keep the songs in time. The clock pulses every ten seconds using the Arduino Uno's internal oscillator. The tone of the buzzer can then be changed by counting clock HIGH pulses and outputting new values at the appropriate time.
+A clock is implemented in the code to keep the songs and LED blinks in time. The clock pulses every ten milliseconds using the Arduino Uno's internal oscillator. The tone of the buzzer can then be changed by counting clock HIGH pulses and outputting new values at the appropriate time.
 
 ## What is in DLYM?
 The components of DLYM are listed below:
