@@ -70,3 +70,5 @@ The components of DLYM are listed below:
 
 
 12.	"GY-80 - Multi Sensor Board." Selfbuilt.net. Selfbuilt, n.d. Web. 01 May 2016. <http://selfbuilt.net/shop/gy-80-inertial-management-unit>.
+
+13.	"Rigid HDPE Polyethylene." Mcmaster.com. McMaster-Carr, 2016. Web. 08 May 2016. <http://www.mcmaster.com/#8619k482/=12bvfps>.
